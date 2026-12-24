@@ -12,10 +12,10 @@
 <body><main class="band"><div class="doc">
 <nav><a href="index.html">Decode</a><a href="#google">Google data</a><a href="#ru" lang="ru">По-русски</a></nav>
 <h1>Privacy policy</h1>
-<p class="soft">Last updated: December 23, 2026</p>
+<p class="soft">Last updated: December 24, 2026</p>
 <p>This policy covers the Decode app for iPhone, its server and this website. Decode is made by an independent developer. Contact: <a href="mailto:pure.distance@yandex.ru">pure.distance@yandex.ru</a>.</p>
 <h3>What stays on your phone</h3>
-<p>Your collection, ratings, dates, shelves and chat history are stored on your phone. A copy leaves the phone only if you export it yourself, or through the device backup you have set up with Apple.</p>
+<p>Your collection, ratings, shelves, chat history and what the chat remembers about you are stored on your phone. A full copy leaves the phone only if you export it yourself, or through the device backup you have set up with Apple. A crash report also stays on your phone and is sent only if you send it yourself. The parts that do leave the phone, and when, are described below.</p>
 <h3 id="google">Google user data</h3>
 <p>Decode asks for access to Google Books or YouTube only when you choose to import from them. The YouTube import uses YouTube API Services; by using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google describes its own handling of data in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You sign in on Google's page; Decode never sees your password.</p>
 <ul>
@@ -24,30 +24,55 @@
 <li><b>How we use it.</b> Only to show you the list, sorted by type, and to add what you select to your Decode collection.</li>
 <li><b>Finding works in liked videos.</b> If you connect YouTube, Decode uses the titles and categories of the videos you liked to suggest books, films, series, games, music and artists. This runs on your phone by fixed rules. To check a suggestion, Decode sends a cleaned-up title or an artist's name, which can come from the channel name, to open catalogues: Wikipedia, Wikidata, Open Library and Apple's catalogue, and TVmaze for posters. It does not send the video link, who you are or the fact that this came from YouTube. An artist's picture may be requested through our server. Nothing is added unless you tick it. An added card holds catalogue data, not the video.</li>
 <li><b>Where it is stored.</b> The selected items are saved on your phone. For Google Books, the access token stays in memory during the import and is not saved. For YouTube, the access token is kept in the protected storage of your phone (Keychain) so the list can be refreshed. YouTube data that has not been refreshed for 30 days is deleted.</li>
-<li><b>Who receives it.</b> Our server and other people receive these items only if you share them: by opening your profile to guests, sharing your ratings, adding an item to a shared shelf or writing about it. If your profile is open to guests, they also see the cards you added from suggestions. To find covers and descriptions, Decode sends a book's title and author, without your identity, to public catalogues such as Wikipedia, Open Library and Apple's catalogue.</li>
+<li><b>Who receives it.</b> Other people see these items only if you share them: by sharing your ratings, adding an item to a shared shelf, attaching a selection to a post, opening a collection by link or writing about it. The same goes for cards you added from suggestions. To find covers and descriptions, Decode looks up the title and author of what you added in open catalogues, directly or through our server, as described under “Search and cards”.</li>
 <li><b>What we never do.</b> We do not use this data to train AI models or for advertising, and we do not sell it.</li>
 <li><b>How to delete it.</b> Remove the items from your collection or delete the app. Disconnecting YouTube in Decode revokes the access and deletes the YouTube data, including saved videos. Cards and artists you added from suggestions stay, and you can delete them at the same moment or later. You can also withdraw access in <a href="https://myaccount.google.com/connections">your Google Account connections</a>; Decode then deletes the YouTube data within 30 days. If you write to us, we will delete what we hold within 7 days.</li>
 </ul>
 <p>Decode's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<h3>Other services you import from</h3>
-<p>Import from Trakt, Hardcover and Spotify works the same way: you sign in on their page, Decode reads your lists once and does not keep the access. Items from Hardcover and Spotify are not sent to AI. Items from Trakt become part of the collection the chat can use.</p>
+<h3>Other ways to import</h3>
+<ul>
+<li><b>Signing in.</b> For Trakt, Hardcover and Spotify you sign in on their page, and Decode reads your lists once and does not keep the access. Items read this way from Hardcover and Spotify are not sent to AI.</li>
+<li><b>The service's page inside Decode.</b> Letterboxd, Goodreads and Netflix can open in a window inside Decode. You sign in yourself, and Decode receives only the file you download. It does not read the page, your password or cookies. The sign-in stays on your phone until the service ends it or you tap “Forget sign-in”.</li>
+<li><b>By name.</b> Decode can read public Letterboxd and Open Library lists, and Spotify or Last.fm listens from the public ListenBrainz diary, by the name you enter. The service sees that name in the request. The diary name is kept on your phone, and recent listens are refreshed until you disconnect it.</li>
+<li><b>Files and pictures.</b> Files you export from a service, including YouTube history and subscriptions from Google Takeout, are read on your phone and are not uploaded. Text in screenshots is recognised on your phone.</li>
+<li><b>Apple Music.</b> With your permission, Decode reads the albums and play counts in the music library on your phone.</li>
+</ul>
+<p>To recognise what a file or list contains and to find covers, Decode looks up titles and names in open catalogues, directly or through our server. Except for the items read after signing in to Google, Hardcover and Spotify, what you add becomes part of the collection the chat can use.</p>
+<h3 id="search">Search and cards</h3>
+<p>What you type in search goes from your phone to open catalogues: Wikipedia, Wikidata, Apple's catalogue, Open Library, TVmaze and Steam. When you open a card, its title is looked up there through our server or directly. Our server keeps the answers for everyone, without noting who asked. Decode does not tell the catalogues who you are, but when the phone contacts them directly, they see its network address, like any website.</p>
+<p>Lyrics come from the open LRCLIB database by song title and artist. Trailers play in the YouTube player, so Google learns which video you opened and from which network address. Previews and songs are played by Apple Music. News comes from the sites of publications, which also see the phone's network address.</p>
 <h3>Chat and AI</h3>
-<p>When you write to the chat or ask for advice, your message, attached photos and text of files, the latest messages and the details enabled under “What the chat knows” go through our server to an outside AI provider. We currently use the MartLLM gateway with DeepSeek models. If you turn on voice, your phone recognises your speech and the recording stays on it. Replies are voiced by ElevenLabs through the same gateway. Titles and original covers may also be sent to an AI provider to draw new covers. Facts the chat remembers about you may be kept on our server until you delete your account.</p>
+<p>When you write to the chat or ask for advice, your message, attached photos and text of files, the latest messages and the details enabled under “What the chat knows” go through our server to an outside AI provider. We currently use the MartLLM gateway with DeepSeek models. If you turn on voice, your phone recognises your speech and the recording stays on it. Replies are voiced by ElevenLabs through the same gateway.</p>
+<p>Besides the chat, an outside AI provider receives the following through our server:</p>
+<ul>
+<li>titles, authors and original covers from your collection, to draw covers and translate titles;</li>
+<li>a title and author when the open catalogues have no cover or match for it, to learn its original name;</li>
+<li>the title, author, type, year, description and small catalogue cover of a work you pick on the screen for adding one work, to fill in its card;</li>
+<li>a book's title and author when you ask for a retelling;</li>
+<li>titles, authors and your ratings from your collection when the app picks “For you” suggestions, if the collection is switched on under “What the chat knows”;</li>
+<li>the lines of a list you paste, or lines your phone reads from a photo or screenshot, if “Fast, with AI” is on. The image itself is not sent. The switch starts on if you have already allowed the chat to send data to AI. Once you have set it yourself, it also lets AI look up a Russian book found by its barcode.</li>
+</ul>
+<p>Decode asks for your permission once before the chat. “For you” suggestions are sent only after it, and you can withdraw it in settings.</p>
+<p>Covers, filling in a card and retellings do not ask separately.</p>
+<p>AI providers handle requests under their own rules. Our server does not add your name or your phone's identifier to them.</p>
 <h3>What other people see</h3>
-<p>Posts, replies, likes, follows, your name and profile photo are public in the app. Age and country are shown only if you fill them in. Ratings are shown only if you share them. While your profile is open, anyone with its link can see your shelves and the notes on them.</p>
+<p>Posts, reviews, replies, polls, selections attached to posts, likes, follows, your name and profile photo are public in the app. In a poll, others see only the vote counts. On a shared shelf, its members see what was put on it. Age and country are shown only if you fill them in. Ratings are shown only if you share them.</p>
+<p>You can also open a collection as a web page. Only you can create its link, and anyone who has the link can see the title, description, covers and list. Your name is not shown there, and we ask search engines not to list the page. If you change the collection, the page changes only when you send the link again.</p>
 <h3>What our server keeps</h3>
-<p>The server, hosted by Railway, keeps what you publish or share, a random identifier for your phone and a daily count of AI requests, stored for up to 90 days without the text of messages. If you sign in with Apple, it also keeps the account identifier Apple gives us. The network address of a new phone is remembered for up to a day to prevent abuse. Hosting providers may process technical data such as network addresses under their own policies.</p>
+<p>The server, hosted by Railway, keeps what you publish or share, including collection pages, which are linked to your profile number there, a random identifier for your phone and a daily count of AI requests, stored for up to 90 days without the text of messages. The network address of a new phone is remembered for up to a day to prevent abuse. Hosting providers may process technical data such as network addresses under their own policies.</p>
 <h3>Deleting your data</h3>
-<p>“Delete account” in the app's settings removes your posts, replies, likes, follows, profile, guest room and chat facts from the server, and takes you off shared shelves. Blocks that other people placed on you and records of handled complaints may remain. The collection on your phone stays until you delete it or the app. You can also write to us and ask for deletion.</p>
+<p>“Delete account” in the app's settings removes your posts, replies, likes, follows, ratings you shared and profile from the server, closes your collection links and takes you off shared shelves. “Close the link” or deleting a collection closes its page and deletes it with its covers; without a connection, a deleted collection's page is closed the next time you open the app online. Deleting the app alone does not close links. Your open links are listed under “Privacy” in the app, and you can close them there even after reinstalling Decode on the same iPhone. From another iPhone, or after yours has been erased, the app may not be able to close them: send us the link and we will remove the page. Blocks that other people placed on you and records of handled complaints may remain. Deleted data is no longer shown or used, but technical traces may stay in the server's database file until they are overwritten. The collection on your phone stays until you delete it or the app. You can also write to us and ask for deletion.</p>
+<h3>Ads and tracking</h3>
+<p>Decode has no ads and no third-party analytics. Data is not sold or passed to data brokers.</p>
 <h3>Changes</h3>
 <p>We will post changes on this page. If we want to use Google data in a new way, we will ask for your consent first.</p>
 <hr style="border:0;border-top:1px solid var(--line);margin:48px 0">
 <div id="ru" lang="ru">
 <h1>Политика конфиденциальности</h1>
-<p class="soft">Обновлено 23 декабря 2026 года</p>
+<p class="soft">Обновлено 24 декабря 2026 года</p>
 <p>Политика касается приложения Decode для iPhone, его сервера и этого сайта. Decode делает независимый разработчик. Почта: <a href="mailto:pure.distance@yandex.ru">pure.distance@yandex.ru</a>.</p>
 <h3>Что остаётся на телефоне</h3>
-<p>Коллекция, оценки, даты, полки и переписка с чатом хранятся на телефоне. Копия уходит, только если вы сами её отправите, или вместе с резервной копией устройства, которую вы настроили у Apple.</p>
+<p>Коллекция, оценки, полки, переписка с чатом и то, что он запомнил о вас, хранятся на телефоне. Полная копия уходит, только если вы сами её отправите, или вместе с резервной копией устройства, которую вы настроили у Apple. Отчёт о сбое тоже лежит на телефоне и уходит, только если вы сами его отправите. Что и когда всё же уходит с телефона, написано ниже.</p>
 <h3>Данные Google</h3>
 <p>Decode просит доступ к Google Книгам или YouTube, только когда вы сами выбираете импорт оттуда. Импорт из YouTube работает через YouTube API Services: пользуясь им, вы принимаете <a href="https://www.youtube.com/t/terms">условия YouTube</a>. Как с данными обращается сам Google, написано в <a href="https://policies.google.com/privacy">его политике конфиденциальности</a>. Вы входите на странице Google, пароль Decode не видит.</p>
 <ul>
@@ -56,21 +81,46 @@
 <li><b>Зачем.</b> Чтобы показать вам список по разделам и добавить отмеченное в коллекцию Decode.</li>
 <li><b>Поиск произведений в понравившихся видео.</b> Если вы подключили YouTube, Decode по названиям и категориям этих видео предлагает книги, фильмы, сериалы, игры, музыку и артистов. Поиск идёт на телефоне по готовым правилам. Для проверки Decode отправляет очищенное название или имя артиста, которое может быть взято из названия канала, в открытые каталоги: Википедию, Викиданные, Open Library и каталог Apple, а за постерами в TVmaze. Ссылку на видео, сведения о вас и то, что это из YouTube, он не отправляет. Фото артиста может запрашиваться через наш сервер. Добавляется только то, что вы отметите. В карточке лежат данные каталога, а не видео.</li>
 <li><b>Где хранится.</b> Отмеченное лежит на телефоне. Ключ доступа к Google Книгам живёт в памяти только во время импорта и не сохраняется. Ключ доступа к YouTube хранится в защищённом хранилище телефона, чтобы обновлять список. Данные YouTube, которые не обновлялись 30 дней, удаляются.</li>
-<li><b>Кто получает.</b> Наш сервер и другие люди получают эти книги и видео, только если вы ими поделились: открыли профиль гостям, показали оценки, поставили на общую полку или написали о них. Если профиль открыт гостям, они видят и карточки, добавленные из предложенного. Чтобы найти обложки и описания, Decode отправляет название и автора книги, без сведений о вас, в открытые каталоги: Википедию, Open Library, каталог Apple и другие.</li>
+<li><b>Кто получает.</b> Другие люди видят эти книги и видео, только если вы ими поделились: показали оценки, поставили на общую полку, прикрепили подборку к записи, открыли подборку по ссылке или написали о них. То же относится к карточкам, добавленным из предложенного. Чтобы найти обложки и описания, Decode ищет название и автора добавленного в открытых каталогах, напрямую или через наш сервер. Подробнее в разделе «Поиск и карточки».</li>
 <li><b>Чего не делаем.</b> Не обучаем на этих данных модели ИИ, не используем для рекламы и не продаём.</li>
 <li><b>Как удалить.</b> Уберите записи из коллекции или удалите приложение. Кнопка отключения YouTube в Decode отзывает доступ и стирает данные YouTube вместе с сохранёнными видео. Карточки и артисты, которых вы добавили из предложенного, остаются: их можно удалить тут же или позже. Отозвать доступ можно и в <a href="https://myaccount.google.com/connections">настройках аккаунта Google</a>, тогда Decode сотрёт данные YouTube в течение 30 дней. Если напишете нам, удалим то, что есть у нас, за 7 дней.</li>
 </ul>
 <p>Decode соблюдает <a href="https://developers.google.com/terms/api-services-user-data-policy">правила Google о данных пользователей</a>, включая требования об ограниченном использовании.</p>
-<h3>Импорт из других сервисов</h3>
-<p>Trakt, Hardcover и Spotify работают так же: вход на их странице, список читается один раз, доступ не сохраняется. Записи из Hardcover и Spotify в ИИ не уходят. Записи из Trakt входят в коллекцию, которую видит чат.</p>
+<h3>Другие способы переноса</h3>
+<ul>
+<li><b>Вход в сервис.</b> В Trakt, Hardcover и Spotify вы входите на их странице, Decode один раз читает списки и доступ не сохраняет. Записи, прочитанные так из Hardcover и Spotify, в ИИ не уходят.</li>
+<li><b>Страница сервиса внутри Decode.</b> Letterboxd, Goodreads и Netflix могут открываться в окне внутри Decode. Вы входите сами, а Decode получает только файл, который вы скачали. Страницу, пароль и куки он не читает. Вход остаётся на телефоне, пока его не завершит сервис или вы не нажмёте «Забыть вход».</li>
+<li><b>По имени.</b> Decode может прочитать открытые списки Letterboxd и Open Library, а прослушанное в Spotify и Last.fm взять из открытого дневника ListenBrainz по имени, которое вы вписали. Сервис видит это имя в запросе. Имя в дневнике хранится на телефоне, а недавние прослушивания обновляются, пока вы не отключите дневник.</li>
+<li><b>Файлы и снимки.</b> Файлы, которые вы выгрузили из сервиса, в том числе история и подписки YouTube из Google Takeout, читаются на телефоне и никуда не загружаются. Текст на снимках экрана тоже распознаёт телефон.</li>
+<li><b>Apple Music.</b> С вашего разрешения Decode читает альбомы и число прослушиваний из медиатеки на телефоне.</li>
+</ul>
+<p>Чтобы узнать, что в файле или списке, и найти обложки, Decode ищет названия и имена в открытых каталогах, напрямую или через наш сервер. Всё добавленное, кроме прочитанного после входа в Google, Hardcover и Spotify, входит в коллекцию, которую видит чат.</p>
+<h3>Поиск и карточки</h3>
+<p>То, что вы набираете в поиске, уходит с телефона в открытые каталоги: Википедию, Викиданные, каталог Apple, Open Library, TVmaze и Steam. Когда вы открываете карточку, её название ищется там через наш сервер или напрямую. Ответы сервер хранит общими для всех, без пометки, кто спросил. Кто вы, Decode каталогам не сообщает, но при прямом обращении они, как любой сайт, видят сетевой адрес телефона.</p>
+<p>Слова песен приходят из открытой базы LRCLIB по названию песни и исполнителю. Трейлер показывает плеер YouTube, поэтому Google узнаёт, какое видео вы открыли и с какого сетевого адреса. Отрывки и песни играет Apple Music. Новости приходят с сайтов изданий, они тоже видят сетевой адрес телефона.</p>
 <h3>Чат и ИИ</h3>
-<p>Когда вы пишете чату или просите совет, сообщение, приложенные фото и текст файлов, последние реплики и сведения из раздела «Что знает чат» уходят через наш сервер стороннему ИИ. Сейчас это модели DeepSeek через сервис MartLLM. Речь распознаёт сам телефон, запись голоса остаётся на нём. Ответы озвучивает ElevenLabs через тот же сервис. Названия и исходные обложки могут уходить ИИ, чтобы нарисовать новые. То, что чат запомнил о вас, может храниться на нашем сервере, пока вы не удалите аккаунт.</p>
+<p>Когда вы пишете чату или просите совет, сообщение, приложенные фото и текст файлов, последние реплики и сведения из раздела «Что знает чат» уходят через наш сервер стороннему ИИ. Сейчас это модели DeepSeek через сервис MartLLM. Речь распознаёт сам телефон, запись голоса остаётся на нём. Ответы озвучивает ElevenLabs через тот же сервис.</p>
+<p>Кроме чата, стороннему ИИ через наш сервер уходят:</p>
+<ul>
+<li>названия, авторы и исходные обложки из коллекции, чтобы нарисовать обложки и перевести названия;</li>
+<li>название и автор, если открытые каталоги не нашли обложку или само произведение, чтобы узнать, как оно называется в оригинале;</li>
+<li>название, автор, вид, год, описание и маленькая обложка из каталога, когда вы выбираете произведение на экране добавления, чтобы заполнить карточку;</li>
+<li>название и автор книги, когда вы просите пересказ;</li>
+<li>названия, авторы и ваши оценки из коллекции, когда приложение подбирает советы «Для вас», если в разделе «Что знает чат» включена коллекция;</li>
+<li>строки списка, который вы вставили, и строки, которые телефон прочитал с фото или снимка экрана, если включено «Быстро, с помощью ИИ». Сама картинка не уходит. Переключатель сразу включён, если вы уже разрешили чату отправлять данные ИИ. Если вы включили его сами, ИИ помогает узнать и русскую книгу по штрихкоду.</li>
+</ul>
+<p>Разрешение Decode спрашивает один раз, перед чатом. Советы «Для вас» идут только после него, отозвать его можно в настройках.</p>
+<p>Обложки, заполнение карточки и пересказ отдельного вопроса не задают.</p>
+<p>Поставщики ИИ обрабатывают запросы по своим правилам. Наш сервер не добавляет к ним ваше имя и номер телефона в системе.</p>
 <h3>Что видят другие</h3>
-<p>Записи, ответы, отметки «Нравится», подписки, имя и фото профиля видны всем в приложении. Возраст и страна видны, только если вы их указали, оценки только если вы ими поделились. Пока профиль открыт, полки и записки на них видит каждый, у кого есть ссылка.</p>
+<p>Записи, рецензии, ответы, опросы, подборки в записях, отметки «Нравится», подписки, имя и фото профиля видны всем в приложении. В опросе другим видно только число голосов. На общей полке участники видят то, что на неё поставили. Возраст и страна видны, только если вы их указали, оценки только если вы ими поделились.</p>
+<p>Подборку можно открыть и страницей в интернете. Ссылку на неё создаёте только вы, и любой, у кого она есть, увидит название, описание, обложки и список. Вашего имени там нет, а поисковики мы просим страницу не показывать. Если вы измените подборку, страница обновится, только когда вы снова отправите ссылку.</p>
 <h3>Что хранит сервер</h3>
-<p>Сервер размещён в Railway. На нём лежит то, что вы опубликовали или открыли другим, случайный номер телефона в системе (не номер для звонков) и число обращений к ИИ по дням: до 90 дней и без текста сообщений. При входе через Apple хранится номер аккаунта, который выдаёт Apple. Сетевой адрес нового телефона сервер помнит до суток, чтобы защититься от злоупотреблений. Хостинг может обрабатывать технические данные по своим правилам.</p>
+<p>Сервер размещён в Railway. На нём лежит то, что вы опубликовали или открыли другим, в том числе страницы подборок (там они связаны с номером вашего профиля), случайный номер телефона в системе (не номер для звонков) и число обращений к ИИ по дням: до 90 дней и без текста сообщений. Сетевой адрес нового телефона сервер помнит до суток, чтобы защититься от злоупотреблений. Хостинг может обрабатывать технические данные по своим правилам.</p>
 <h3>Удаление</h3>
-<p>«Удалить аккаунт» в настройках стирает с сервера ваши записи, ответы, отметки, подписки, профиль, комнату для гостей и то, что запомнил чат, и убирает вас с общих полок. Могут остаться блокировки, которые поставили вам другие люди, и записи о разобранных жалобах. Коллекция на телефоне остаётся, пока вы не удалите её или приложение. Можно и написать нам на почту.</p>
+<p>«Удалить аккаунт» в настройках стирает с сервера ваши записи, ответы, отметки, подписки, оценки, которыми вы поделились, и профиль, закрывает ссылки на подборки и убирает вас с общих полок. Кнопка «Закрыть ссылку» или удаление подборки закрывает её страницу и удаляет её вместе с обложками. Если связи нет, страница удалённой подборки закроется, когда вы в следующий раз откроете приложение с интернетом. Если удалить только приложение, ссылки останутся открытыми. Они видны в разделе «Приватность», и закрыть их там можно и после переустановки Decode на том же iPhone. С другого iPhone или после его сброса закрыть их из приложения может не получиться: пришлите нам ссылку, и мы уберём страницу. Могут остаться блокировки, которые поставили вам другие люди, и записи о разобранных жалобах. Удалённое больше не показывается и не используется, но технические следы могут оставаться в файле базы на сервере, пока их не заменят новые данные. Коллекция на телефоне остаётся, пока вы не удалите её или приложение. Можно и написать нам на почту.</p>
+<h3>Реклама и слежка</h3>
+<p>В Decode нет рекламы и сторонних счётчиков. Данные не продаются и не передаются тем, кто торгует сведениями о людях.</p>
 <h3>Изменения</h3>
 <p>Изменения появятся на этой странице. Если понадобится использовать данные Google по-новому, сначала спросим вашего согласия.</p>
 </div></div></main></body></html>
